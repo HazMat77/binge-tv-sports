@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-tv-sports/main/BingeTVSports-1.0.3-universal.apk",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-tv-sports/main/BingeTVSports-1.0.4-universal.apk",
   "downloadUrlArm64": "",
   "downloadUrlArm32": "",
-  "releaseNotes": "More games and streams from LiveLive and NTV. Updated stream finders."
+  "releaseNotes": "Server update."
 }
